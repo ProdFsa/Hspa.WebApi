@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fsa.Hspa.WebApi", "Fsa.Hspa.WebApi\Fsa.Hspa.WebApi.csproj", "{539F5F2C-BAD4-45AF-9D9A-7E2619E70334}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fsa.Hspa.Common", "Fsa.Hspa.Common\Fsa.Hspa.Common.csproj", "{CCE7A40A-A5BD-443C-A969-642F7BA64D94}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fsa.Hspa.Database", "Fsa.Hspa.Database\Fsa.Hspa.Database.csproj", "{1CFA07B5-C99C-4B0E-A49A-12824FCB069C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fsa.Hspa.Database.Scripts", "Fsa.Hspa.Database.Scripts\Fsa.Hspa.Database.Scripts.csproj", "{18194312-47BA-447F-8E73-59843ED074D1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fsa.Hspa.Services", "Fsa.Hspa.Services\Fsa.Hspa.Services.csproj", "{81C485D2-6E22-49C6-B07A-55F3CB74090C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fsa.Hspa.Entities", "Fsa.Hspa.Entities\Fsa.Hspa.Entities.csproj", "{A3D4759A-C11F-481D-B73B-FFFDF7599A13}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{539F5F2C-BAD4-45AF-9D9A-7E2619E70334}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{539F5F2C-BAD4-45AF-9D9A-7E2619E70334}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{539F5F2C-BAD4-45AF-9D9A-7E2619E70334}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{539F5F2C-BAD4-45AF-9D9A-7E2619E70334}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CCE7A40A-A5BD-443C-A969-642F7BA64D94}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CCE7A40A-A5BD-443C-A969-642F7BA64D94}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CCE7A40A-A5BD-443C-A969-642F7BA64D94}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CCE7A40A-A5BD-443C-A969-642F7BA64D94}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1CFA07B5-C99C-4B0E-A49A-12824FCB069C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1CFA07B5-C99C-4B0E-A49A-12824FCB069C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1CFA07B5-C99C-4B0E-A49A-12824FCB069C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1CFA07B5-C99C-4B0E-A49A-12824FCB069C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{18194312-47BA-447F-8E73-59843ED074D1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{18194312-47BA-447F-8E73-59843ED074D1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{18194312-47BA-447F-8E73-59843ED074D1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{18194312-47BA-447F-8E73-59843ED074D1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{81C485D2-6E22-49C6-B07A-55F3CB74090C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81C485D2-6E22-49C6-B07A-55F3CB74090C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81C485D2-6E22-49C6-B07A-55F3CB74090C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81C485D2-6E22-49C6-B07A-55F3CB74090C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A3D4759A-C11F-481D-B73B-FFFDF7599A13}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A3D4759A-C11F-481D-B73B-FFFDF7599A13}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A3D4759A-C11F-481D-B73B-FFFDF7599A13}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A3D4759A-C11F-481D-B73B-FFFDF7599A13}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {76EAFFE1-B6CE-4745-8949-7FBA632142DB}
+	EndGlobalSection
+EndGlobal

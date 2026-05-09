@@ -1,0 +1,6 @@
+@Fsa.Hspa.WebApi_HostAddress = http://localhost:5115
+
+GET {{Fsa.Hspa.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
